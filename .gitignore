@@ -1,0 +1,6 @@
+*.db
+*.joblib
+metrics.json
+__pycache__/
+*.csv
+.venv/
